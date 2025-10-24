@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack - Tvoj Fitness Partner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">💪 FitTrack</h1>
+            <div class="nav-links">
+                <a href="#dashboard" class="nav-link active" data-tab="dashboard">Dashboard</a>
+                <a href="#workout" class="nav-link" data-tab="workout">Nova Vežba</a>
+                <a href="#history" class="nav-link" data-tab="history">Istorija</a>
+                <a href="#analytics" class="nav-link" data-tab="analytics">Napredak</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Dashboard Tab -->
+        <section id="dashboard" class="tab-content active">
+            <h2>Tvoj Dashboard</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🏋️</div>
+                    <div class="stat-info">
+                        <h3 id="totalWorkouts">0</h3>
+                        <p>Ukupno Vežbi</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📅</div>
+                    <div class="stat-info">
+                        <h3 id="thisWeek">0</h3>
+                        <p>Ove Nedelje</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🔥</div>
+                    <div class="stat-info">
+                        <h3 id="streak">0</h3>
+                        <p>Dnevni Niz</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-info">
+                        <h3 id="totalSets">0</h3>
+                        <p>Ukupno Setova</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recent-section">
+                <h3>Poslednje Vežbe</h3>
+                <div id="recentWorkouts" class="recent-list">
+                    <p class="empty-state">Nemaš još vežbi. Dodaj prvu vežbu! 💪</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Add Workout Tab -->
+        <section id="workout" class="tab-content">
+            <h2>Dodaj Novu Vežbu</h2>
+            <div class="workout-form-container">
+                <form id="workoutForm" class="workout-form">
+                    <div class="form-group">
+                        <label for="exerciseName">Naziv Vežbe</label>
+                        <input type="text" id="exerciseName" placeholder="npr. Bench Press, Squat..." required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="muscleGroup">Mišićna Grupa</label>
+                        <select id="muscleGroup" required>
+                            <option value="">Izaberi...</option>
+                            <option value="grudi">Grudi</option>
+                            <option value="ledja">Leđa</option>
+                            <option value="noge">Noge</option>
+                            <option value="ramena">Ramena</option>
+                            <option value="ruke">Ruke</option>
+                            <option value="trbuh">Trbuh</option>
+                        </select>
+                    </div>
+
+                    <div class="sets-container" id="setsContainer">
+                        <h3>Setovi</h3>
+                        <div class="set-item">
+                            <div class="set-inputs">
+                                <div class="input-group">
+                                    <label>Set 1</label>
+                                    <input type="number" class="set-reps" placeholder="Ponavljanja" min="1" required>
+                                    <input type="number" class="set-weight" placeholder="Težina (kg)" min="0" step="0.5" required>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" id="addSetBtn" class="btn btn-secondary">+ Dodaj Set</button>
+
+                    <div class="form-group">
+                        <label for="notes">Napomene (opciono)</label>
+                        <textarea id="notes" rows="3" placeholder="Kako si se osećao, bilo kakve napomene..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Sačuvaj Vežbu</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- History Tab -->
+        <section id="history" class="tab-content">
+            <h2>Istorija Vežbi</h2>
+            <div class="filter-container">
+                <select id="filterMuscleGroup" class="filter-select">
+                    <option value="all">Sve Grupe</option>
+                    <option value="grudi">Grudi</option>
+                    <option value="ledja">Leđa</option>
+                    <option value="noge">Noge</option>
+                    <option value="ramena">Ramena</option>
+                    <option value="ruke">Ruke</option>
+                    <option value="trbuh">Trbuh</option>
+                </select>
+            </div>
+            <div id="historyList" class="history-list">
+                <p class="empty-state">Nema zapisanih vežbi.</p>
+            </div>
+        </section>
+
+        <!-- Analytics Tab -->
+        <section id="analytics" class="tab-content">
+            <h2>Tvoj Napredak</h2>
+            <div class="analytics-container">
+                <div class="chart-section">
+                    <h3>Vežbe Po Mišićnim Grupama</h3>
+                    <div id="muscleGroupChart" class="chart">
+                        <p class="empty-state">Dodaj vežbe da vidiš statistiku.</p>
+                    </div>
+                </div>
+
+                <div class="chart-section">
+                    <h3>Ukupan Volumen (kg)</h3>
+                    <div id="volumeChart" class="chart">
+                        <p class="empty-state">Dodaj vežbe da vidiš volumen.</p>
+                    </div>
+                </div>
+
+                <div class="chart-section">
+                    <h3>Aktivnost Po Danima</h3>
+                    <div id="weeklyChart" class="chart">
+                        <p class="empty-state">Dodaj vežbe da vidiš aktivnost.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 FitTrack - Made with 💪 by You</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
