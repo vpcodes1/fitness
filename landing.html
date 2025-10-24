@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack PRO - Level Up Your Fitness 💪</title>
+    <meta name="description" content="Moderna fitness tracking aplikacija sa gamifikacijom, leaderboard-om, nutrition tracking-om i boss fight-ovima! Postani fitness legenda.">
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">💪</span>
+                <span class="brand-name">FitTrack <span class="pro">PRO</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link">Kako Radi?</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#demo" class="nav-link">Demo</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="index.html" class="btn btn-primary">Probaj Sad 🚀</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">🔥</span>
+                    <span>VERZIJA 2.0 - Upravo Released!</span>
+                </div>
+                <h1 class="hero-title">
+                    Level Up Your <span class="gradient-text">Fitness</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Prvi fitness tracker sa pravom RPG gamifikacijom! Osvajaj XP, bori se protiv Boss-ova,
+                    takmičuj se na Leaderboard-u i postani <strong>Fitness Legenda</strong> 👑
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-value">50</div>
+                        <div class="stat-label">Achievements</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">5</div>
+                        <div class="stat-label">Boss Fights</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">∞</div>
+                        <div class="stat-label">Levels</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value">0</div>
+                        <div class="stat-label">Dependencies</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="index.html" class="btn btn-hero-primary">
+                        <span>Započni Besplatno</span>
+                        <span class="btn-icon">→</span>
+                    </a>
+                    <a href="#demo" class="btn btn-hero-secondary">
+                        <span class="btn-icon">▶</span>
+                        <span>Pogledaj Demo</span>
+                    </a>
+                </div>
+                <p class="hero-note">✅ Bez kreditne kartice • ✅ 100% Besplatno • ✅ Offline-first</p>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Šta Čini FitTrack PRO <span class="gradient-text">Jedinstvenim?</span></h2>
+                <p class="section-subtitle">Zaboravi dosadne spreadsheet-e i obične fitness trackere. Ovo je nova era. 🎮</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1: Gamification -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">🎮</div>
+                    <h3 class="feature-title">RPG Gamifikacija</h3>
+                    <p class="feature-description">
+                        Pravi RPG sistem! Osvajaj XP za svaku vežbu, napreduj kroz levele, otključavaj 50 achievements,
+                        i završavaj Daily & Weekly quest-ove. Trening nikada nije bio ovoliko zabavan!
+                    </p>
+                    <ul class="feature-list">
+                        <li>✨ Beskonačni leveli sa XP sistemom</li>
+                        <li>🏆 50 različitih achievements</li>
+                        <li>🎯 Daily & Weekly quest-ovi</li>
+                        <li>👑 Level up animacije</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 2: Boss Fights -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">⚔️</div>
+                    <h3 class="feature-title">Epic Boss Fights</h3>
+                    <p class="feature-description">
+                        Pobedi 5 epic Boss-ova za masivne nagrade! Od Iron Golem-a do Ultimate Dragon-a,
+                        svaki boss ima specifične zahteve i nagrade do 10,000 XP!
+                    </p>
+                    <ul class="feature-list">
+                        <li>🤖 Iron Golem - Easy (200 XP)</li>
+                        <li>⚔️ Steel Titan - Medium (500 XP)</li>
+                        <li>⚡ Thunder Beast - Hard (1000 XP)</li>
+                        <li>🐉 Ultimate Dragon - LEGENDARY!</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 3: Leaderboard -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">🏆</div>
+                    <h3 class="feature-title">Leaderboard & Challenges</h3>
+                    <p class="feature-description">
+                        Takmičuj se sa drugim korisnicima! Weekly i All-Time leaderboard-ovi, vidi svoj rank,
+                        učestvuj u nedeljnim izazovima i osvoji Top 3 poziciju! 🥇🥈🥉
+                    </p>
+                    <ul class="feature-list">
+                        <li>📊 Weekly Leaderboard</li>
+                        <li>💎 All-Time Rankings</li>
+                        <li>🎖️ Volume Challenge</li>
+                        <li>🔥 Competitive atmosphere</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 4: Quick Tracking -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Ultra-Fast Tracking</h3>
+                    <p class="feature-description">
+                        Dizajniran za brzinu! Workout template-i, rest timer, one-click repeat workouts.
+                        Najbrže dodavanje vežbi na tržištu - ideal za gym!
+                    </p>
+                    <ul class="feature-list">
+                        <li>⏱️ Rest Timer (1-3min)</li>
+                        <li>📋 Workout Templates</li>
+                        <li>🔄 Repeat Previous Workouts</li>
+                        <li>🚀 Lightning-fast input</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 5: Advanced Analytics -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Advanced Analytics</h3>
+                    <p class="feature-description">
+                        Detaljno praćenje napretka! Personal Records, 1RM Calculator, volume po mišićnim grupama,
+                        nedeljni grafici aktivnosti i još mnogo više.
+                    </p>
+                    <ul class="feature-list">
+                        <li>🏋️ Personal Records (PRs)</li>
+                        <li>🧮 1RM Calculator (Epley)</li>
+                        <li>📈 Volume per Muscle Group</li>
+                        <li>📉 7-Day Activity Charts</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 6: Nutrition Tracking -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">🥗</div>
+                    <h3 class="feature-title">Nutrition Tracking</h3>
+                    <p class="feature-description">
+                        Kompletno praćenje ishrane! Kalorije, protein, carbs, fats - sve na jednom mestu.
+                        Postavi ciljeve, prati obroke i optimizuj svoju ishranu.
+                    </p>
+                    <ul class="feature-list">
+                        <li>🔥 Calorie Tracking</li>
+                        <li>🍗 Macro Nutrients (P/C/F)</li>
+                        <li>🎯 Prilagodljivi ciljevi</li>
+                        <li>📝 Meal Logging</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 7: Workout Plans -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">📋</div>
+                    <h3 class="feature-title">Custom Workout Plans</h3>
+                    <p class="feature-description">
+                        Kreiraj i prati custom workout planove! Template sistem, plan management,
+                        i praćenje treninga po planovima - sve što ti treba za strukturiran trening.
+                    </p>
+                    <ul class="feature-list">
+                        <li>📝 Kreiraj custom planove</li>
+                        <li>📋 Template sistem</li>
+                        <li>📊 Plan tracking</li>
+                        <li>🗂️ Plan management</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 8: Progress Photos -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">📸</div>
+                    <h3 class="feature-title">Progress Photos</h3>
+                    <p class="feature-description">
+                        Vizuelno praćenje transformacije! Upload progress fotografija, before/after comparison,
+                        date stamps - vidi svoj napredak tokom vremena!
+                    </p>
+                    <ul class="feature-list">
+                        <li>📷 Upload fotografija</li>
+                        <li>⏳ Before/After tracking</li>
+                        <li>📅 Date stamps</li>
+                        <li>🎨 Visual transformations</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 9: Data Export -->
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon">📥</div>
+                    <h3 class="feature-title">Data Export</h3>
+                    <p class="feature-description">
+                        Tvoji podaci, tvoja kontrola! Export workouts u CSV format, generiši PDF Analytics Report,
+                        i imaj potpunu kontrolu nad svojim fitness podacima.
+                    </p>
+                    <ul class="feature-list">
+                        <li>📄 CSV Export</li>
+                        <li>📊 PDF Analytics Report</li>
+                        <li>💾 Kompletna istorija</li>
+                        <li>🔒 Privacy-first</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kako <span class="gradient-text">Funkcioniše?</span></h2>
+                <p class="section-subtitle">Jednostavno. Moćno. Zabavno. 🎮</p>
+            </div>
+
+            <div class="steps">
+                <div class="step" data-animate>
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3 class="step-title">💪 Dodaj Vežbu</h3>
+                        <p class="step-description">
+                            Unesi naziv vežbe, izaberi mišićnu grupu, dodaj setove sa težinom i ponavljanjima.
+                            Sistem automatski računa volumen i dodeljuje XP!
+                        </p>
+                        <div class="step-example">
+                            <strong>Primer:</strong> Bench Press 3x8 sa 80kg = <span class="highlight">227 XP!</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step" data-animate>
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3 class="step-title">🎯 Osvajaj XP & Level Up</h3>
+                        <p class="step-description">
+                            Svaka vežba ti donosi XP. Sakupljaj XP da podigneš level! Svaki level je teži,
+                            ali nagrade su sve veće. Level 1 → 2 treba 100 XP, Level 2 → 3 treba 200 XP, itd.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step" data-animate>
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3 class="step-title">🏆 Unlock Achievements</h3>
+                        <p class="step-description">
+                            Završi 50 vežbi, drži 30-dnevni streak, podini 10,000kg total volume...
+                            50 različitih achievements čeka da ih otključaš!
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step" data-animate>
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3 class="step-title">⚔️ Pobedi Boss-ove</h3>
+                        <p class="step-description">
+                            Spremna si za veliki izazov? Izaberi Boss Fight! Svaki boss ima specifične zahteve
+                            i masivne XP nagrade. Pobedi Ultimate Dragon-a za 10,000 XP!
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step" data-animate>
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3 class="step-title">📊 Prati Napredak</h3>
+                        <p class="step-description">
+                            Detaljni grafici, Personal Records, 1RM calculator, volume per muscle group...
+                            Vidi svoj napredak u realnom vremenu i optimizuj svoj trening!
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step" data-animate>
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3 class="step-title">👑 Postani Legenda</h3>
+                        <p class="step-description">
+                            Takmičuj se na Leaderboard-u, osvoji Top 3 poziciju, završi sve quest-ove,
+                            otključaj sve achievements i postani TRUE FITNESS LEGEND! 🔥
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pogledaj <span class="gradient-text">FitTrack PRO</span> U Akciji</h2>
+                <p class="section-subtitle">Jedna slika vredi više od hiljadu reči... ali FitTrack vredi više od hiljadu aplikacija! 💪</p>
+            </div>
+
+            <div class="demo-showcase">
+                <div class="demo-item" data-animate>
+                    <div class="demo-screen">
+                        <div class="demo-placeholder dashboard">
+                            <div class="placeholder-content">
+                                <h3>🎮 Dashboard</h3>
+                                <p>Level, XP Bar, Active Quests, Stats</p>
+                                <div class="demo-stats">
+                                    <span class="demo-badge">Level 12</span>
+                                    <span class="demo-badge">2,450 XP</span>
+                                    <span class="demo-badge">Rank #17</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-description">
+                        <h4>Personalizirani Dashboard</h4>
+                        <p>Vidi svoj level, XP progress, aktivne quest-ove i statistike na jednom mestu.</p>
+                    </div>
+                </div>
+
+                <div class="demo-item" data-animate>
+                    <div class="demo-screen">
+                        <div class="demo-placeholder achievements">
+                            <div class="placeholder-content">
+                                <h3>🏆 Achievements</h3>
+                                <p>50 Achievements To Unlock!</p>
+                                <div class="demo-achievements">
+                                    <span class="achievement-icon">🎯</span>
+                                    <span class="achievement-icon">💪</span>
+                                    <span class="achievement-icon">🏆</span>
+                                    <span class="achievement-icon">👑</span>
+                                    <span class="achievement-icon">🔥</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-description">
+                        <h4>50 Achievements</h4>
+                        <p>Od "Prvi Korak" do "Fitness Legenda" - 50 achievement-a te čeka!</p>
+                    </div>
+                </div>
+
+                <div class="demo-item" data-animate>
+                    <div class="demo-screen">
+                        <div class="demo-placeholder bossfights">
+                            <div class="placeholder-content">
+                                <h3>⚔️ Boss Fights</h3>
+                                <p>Epic Challenges Await!</p>
+                                <div class="demo-bosses">
+                                    <span class="boss-icon">🤖</span>
+                                    <span class="boss-icon">⚔️</span>
+                                    <span class="boss-icon">⚡</span>
+                                    <span class="boss-icon">👹</span>
+                                    <span class="boss-icon">🐉</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="demo-description">
+                        <h4>Boss Fights</h4>
+                        <p>Pobedi 5 epic boss-ova za masivne nagrade i glory!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="demo-cta">
+                <a href="index.html" class="btn btn-large">Probaj FitTrack PRO Sad! 🚀</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Izaberi Svoj <span class="gradient-text">Plan</span></h2>
+                <p class="section-subtitle">Počni besplatno. Upgrade-uj kada budeš spreman. 💰</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Free Tier -->
+                <div class="pricing-card" data-animate>
+                    <div class="pricing-badge">Starter</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Free</h3>
+                        <div class="pricing-price">
+                            <span class="price">$0</span>
+                            <span class="period">/mesec</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✅ Do 10 vežbi mesečno</li>
+                        <li>✅ Osnovni tracking</li>
+                        <li>✅ 20 Achievements</li>
+                        <li>✅ Dashboard statistike</li>
+                        <li>✅ Istorija vežbi (30 dana)</li>
+                        <li>❌ Leaderboard</li>
+                        <li>❌ Boss Fights</li>
+                        <li>❌ Nutrition Tracking</li>
+                    </ul>
+                    <a href="index.html" class="btn btn-pricing">Započni Besplatno</a>
+                </div>
+
+                <!-- Basic Tier -->
+                <div class="pricing-card" data-animate>
+                    <div class="pricing-badge">Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Basic</h3>
+                        <div class="pricing-price">
+                            <span class="price">$5</span>
+                            <span class="period">/mesec</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✅ <strong>Unlimited</strong> vežbe</li>
+                        <li>✅ Kompletna istorija</li>
+                        <li>✅ 50 Achievements</li>
+                        <li>✅ Leaderboard Access</li>
+                        <li>✅ Daily & Weekly Quests</li>
+                        <li>✅ Rest Timer</li>
+                        <li>✅ Workout Templates</li>
+                        <li>❌ Boss Fights</li>
+                        <li>❌ Nutrition Tracking</li>
+                    </ul>
+                    <a href="index.html" class="btn btn-pricing">Upgrade to Basic</a>
+                </div>
+
+                <!-- Pro Tier - HIGHLIGHTED -->
+                <div class="pricing-card pricing-featured" data-animate>
+                    <div class="pricing-badge featured">Best Value 🔥</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Pro</h3>
+                        <div class="pricing-price">
+                            <span class="price">$15</span>
+                            <span class="period">/mesec</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✅ <strong>SVE iz Basic plana</strong></li>
+                        <li>✅ Boss Fights (5 Boss-ova)</li>
+                        <li>✅ Nutrition Tracking</li>
+                        <li>✅ Custom Workout Plans</li>
+                        <li>✅ Progress Photos</li>
+                        <li>✅ Data Export (CSV/PDF)</li>
+                        <li>✅ Advanced Analytics</li>
+                        <li>✅ 1RM Calculator</li>
+                        <li>✅ Priority Support</li>
+                    </ul>
+                    <a href="index.html" class="btn btn-pricing-featured">Get Pro Now! 🚀</a>
+                </div>
+
+                <!-- Elite Tier -->
+                <div class="pricing-card" data-animate>
+                    <div class="pricing-badge">Ultimate</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-title">Elite</h3>
+                        <div class="pricing-price">
+                            <span class="price">$25</span>
+                            <span class="period">/mesec</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✅ <strong>SVE iz Pro plana</strong></li>
+                        <li>✅ AI Trener (coming soon)</li>
+                        <li>✅ Custom Avatar Creation</li>
+                        <li>✅ Exclusive Boss-ovi</li>
+                        <li>✅ Private Discord Channel</li>
+                        <li>✅ Personal Trainer Support</li>
+                        <li>✅ Video Instrukcije</li>
+                        <li>✅ Early Access Features</li>
+                        <li>✅ White-glove Support</li>
+                    </ul>
+                    <a href="index.html" class="btn btn-pricing">Go Elite! 👑</a>
+                </div>
+            </div>
+
+            <div class="pricing-note">
+                <p>💳 Svi planovi uključuju 14-dana money-back garanciju</p>
+                <p>🔒 Bez skrivenih troškova • Cancel bilo kada</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content" data-animate>
+                <h2 class="cta-title">Spreman Da Postaneš <span class="gradient-text">Fitness Legenda?</span></h2>
+                <p class="cta-subtitle">
+                    Pridruži se hiljadama korisnika koji su već level-ovali svoj fitness!
+                    Počni danas - potpuno besplatno. 🚀
+                </p>
+                <div class="cta-buttons">
+                    <a href="index.html" class="btn btn-hero-primary">
+                        <span>Započni Sad</span>
+                        <span class="btn-icon">→</span>
+                    </a>
+                    <a href="#features" class="btn btn-hero-secondary">
+                        <span>Saznaj Više</span>
+                    </a>
+                </div>
+                <div class="cta-features">
+                    <span class="cta-feature">✅ Bez kreditne kartice</span>
+                    <span class="cta-feature">✅ Setup za 2 minuta</span>
+                    <span class="cta-feature">✅ Radi offline</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo">💪</span>
+                        <span class="brand-name">FitTrack <span class="pro">PRO</span></span>
+                    </div>
+                    <p class="footer-tagline">Level Up Your Fitness 🚀</p>
+                    <p class="footer-version">Version 2.0</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#pricing">Pricing</a></li>
+                            <li><a href="#demo">Demo</a></li>
+                            <li><a href="index.html">Launch App</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Documentation</a></li>
+                            <li><a href="#">Tutorials</a></li>
+                            <li><a href="#">API</a></li>
+                            <li><a href="#">Changelog</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                            <li><a href="#">GDPR</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2024 FitTrack PRO. Made with 💪, ☕, and 🔥
+                </p>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+                    <a href="#" class="social-link" aria-label="Discord">💬</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="landing.js"></script>
+</body>
+</html>
