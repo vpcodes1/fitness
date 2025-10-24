@@ -3,18 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FitTrack - Tvoj Fitness Partner</title>
+    <title>FitTrack Pro - Level Up Your Fitness</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <nav class="navbar">
         <div class="container">
-            <h1 class="logo">💪 FitTrack</h1>
-            <div class="nav-links">
-                <a href="#dashboard" class="nav-link active" data-tab="dashboard">Dashboard</a>
-                <a href="#workout" class="nav-link" data-tab="workout">Nova Vežba</a>
-                <a href="#history" class="nav-link" data-tab="history">Istorija</a>
-                <a href="#analytics" class="nav-link" data-tab="analytics">Napredak</a>
+            <h1 class="logo">💪 FitTrack <span class="pro-badge">PRO</span></h1>
+            <div class="user-level">
+                <span id="userLevelNav">Level 1</span>
+                <span class="xp-text" id="xpNav">0 XP</span>
+            </div>
+        </div>
+        <div class="nav-tabs">
+            <div class="container">
+                <div class="nav-links">
+                    <a href="#dashboard" class="nav-link active" data-tab="dashboard">🏠 Dashboard</a>
+                    <a href="#quick" class="nav-link" data-tab="quick">⚡ Quick</a>
+                    <a href="#workout" class="nav-link" data-tab="workout">➕ Nova Vežba</a>
+                    <a href="#history" class="nav-link" data-tab="history">📖 Istorija</a>
+                    <a href="#analytics" class="nav-link" data-tab="analytics">📊 Napredak</a>
+                    <a href="#leaderboard" class="nav-link" data-tab="leaderboard">🏆 Leaderboard</a>
+                    <a href="#achievements" class="nav-link" data-tab="achievements">🎖️ Achievements</a>
+                    <a href="#quests" class="nav-link" data-tab="quests">🎯 Quests</a>
+                </div>
             </div>
         </div>
     </nav>
@@ -23,6 +35,42 @@
         <!-- Dashboard Tab -->
         <section id="dashboard" class="tab-content active">
             <h2>Tvoj Dashboard</h2>
+
+            <!-- Player Profile Card -->
+            <div class="player-card">
+                <div class="player-info">
+                    <div class="player-avatar">🦾</div>
+                    <div class="player-details">
+                        <h3 id="playerName">Fitness Warrior</h3>
+                        <div class="level-badge">
+                            <span class="level-text">Level <span id="playerLevel">1</span></span>
+                        </div>
+                        <div class="xp-bar-container">
+                            <div class="xp-bar">
+                                <div class="xp-fill" id="xpFill" style="width: 0%"></div>
+                            </div>
+                            <div class="xp-text-below">
+                                <span id="currentXP">0</span> / <span id="nextLevelXP">100</span> XP
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="player-stats-mini">
+                    <div class="mini-stat">
+                        <span class="mini-stat-label">Total XP</span>
+                        <span class="mini-stat-value" id="totalXP">0</span>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="mini-stat-label">Achievements</span>
+                        <span class="mini-stat-value" id="totalAchievements">0/20</span>
+                    </div>
+                    <div class="mini-stat">
+                        <span class="mini-stat-label">Rank</span>
+                        <span class="mini-stat-value" id="playerRank">#-</span>
+                    </div>
+                </div>
+            </div>
+
             <div class="stats-grid">
                 <div class="stat-card">
                     <div class="stat-icon">🏋️</div>
@@ -54,10 +102,74 @@
                 </div>
             </div>
 
+            <!-- Active Quests -->
+            <div class="recent-section">
+                <h3>Aktivni Quests</h3>
+                <div id="activeQuests" class="quests-mini">
+                    <p class="empty-state">Nema aktivnih quest-ova.</p>
+                </div>
+            </div>
+
             <div class="recent-section">
                 <h3>Poslednje Vežbe</h3>
                 <div id="recentWorkouts" class="recent-list">
                     <p class="empty-state">Nemaš još vežbi. Dodaj prvu vežbu! 💪</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Workout Tab -->
+        <section id="quick" class="tab-content">
+            <h2>⚡ Quick Workout</h2>
+            <p class="section-description">Brzo zabelezi vežbu - izaberi template ili upiši brzo!</p>
+
+            <!-- Workout Templates -->
+            <div class="templates-section">
+                <h3>Workout Templates</h3>
+                <div class="templates-grid" id="templatesGrid">
+                    <div class="template-card" data-template="push">
+                        <div class="template-icon">💪</div>
+                        <div class="template-name">Push Day</div>
+                        <div class="template-desc">Grudi, Ramena, Triceps</div>
+                    </div>
+                    <div class="template-card" data-template="pull">
+                        <div class="template-icon">🔙</div>
+                        <div class="template-name">Pull Day</div>
+                        <div class="template-desc">Leđa, Biceps</div>
+                    </div>
+                    <div class="template-card" data-template="legs">
+                        <div class="template-icon">🦵</div>
+                        <div class="template-name">Leg Day</div>
+                        <div class="template-desc">Noge, Trbuh</div>
+                    </div>
+                    <div class="template-card" data-template="upper">
+                        <div class="template-icon">💪</div>
+                        <div class="template-name">Upper Body</div>
+                        <div class="template-desc">Gornji deo tela</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rest Timer -->
+            <div class="timer-section">
+                <h3>Rest Timer</h3>
+                <div class="timer-card">
+                    <div class="timer-display" id="timerDisplay">00:00</div>
+                    <div class="timer-controls">
+                        <button class="btn btn-timer" onclick="app.startTimer(60)">1 min</button>
+                        <button class="btn btn-timer" onclick="app.startTimer(90)">1.5 min</button>
+                        <button class="btn btn-timer" onclick="app.startTimer(120)">2 min</button>
+                        <button class="btn btn-timer" onclick="app.startTimer(180)">3 min</button>
+                        <button class="btn btn-danger" onclick="app.stopTimer()">Stop</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Log Previous Workout -->
+            <div class="quick-log-section">
+                <h3>Ponovi Prethodnu Vežbu</h3>
+                <div id="previousWorkouts" class="previous-workouts">
+                    <p class="empty-state">Nema prethodnih vežbi.</p>
                 </div>
             </div>
         </section>
@@ -132,6 +244,28 @@
         <!-- Analytics Tab -->
         <section id="analytics" class="tab-content">
             <h2>Tvoj Napredak</h2>
+
+            <!-- Personal Records -->
+            <div class="pr-section">
+                <h3>💎 Personal Records (PRs)</h3>
+                <div id="personalRecords" class="pr-grid">
+                    <p class="empty-state">Dodaj vežbe da vidiš PRs.</p>
+                </div>
+            </div>
+
+            <!-- 1RM Calculator -->
+            <div class="calculator-section">
+                <h3>🧮 1RM Kalkulator</h3>
+                <div class="calculator-card">
+                    <div class="calc-inputs">
+                        <input type="number" id="calcWeight" placeholder="Težina (kg)" min="1" step="0.5">
+                        <input type="number" id="calcReps" placeholder="Ponavljanja" min="1" max="20">
+                        <button class="btn btn-secondary" onclick="app.calculate1RM()">Izračunaj</button>
+                    </div>
+                    <div class="calc-result" id="calcResult"></div>
+                </div>
+            </div>
+
             <div class="analytics-container">
                 <div class="chart-section">
                     <h3>Vežbe Po Mišićnim Grupama</h3>
@@ -153,12 +287,122 @@
                         <p class="empty-state">Dodaj vežbe da vidiš aktivnost.</p>
                     </div>
                 </div>
+
+                <!-- Volume per Muscle Group -->
+                <div class="chart-section">
+                    <h3>Volumen Po Mišićnim Grupama (7 dana)</h3>
+                    <div id="muscleVolumeChart" class="chart">
+                        <p class="empty-state">Dodaj vežbe da vidiš volumen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leaderboard Tab -->
+        <section id="leaderboard" class="tab-content">
+            <h2>🏆 Leaderboard</h2>
+
+            <!-- Weekly Challenge -->
+            <div class="challenge-banner">
+                <h3>Nedeljni Challenge</h3>
+                <div class="challenge-info">
+                    <div class="challenge-title">💪 Volume Challenge</div>
+                    <div class="challenge-desc">Ko najviše podigne ukupno kg ove nedelje?</div>
+                    <div class="challenge-timer" id="challengeTimer">Završava za: 3d 12h</div>
+                </div>
+            </div>
+
+            <!-- Leaderboard Tabs -->
+            <div class="leaderboard-tabs">
+                <button class="lb-tab active" data-lb="weekly">Ova Nedelja</button>
+                <button class="lb-tab" data-lb="alltime">Svih Vremena</button>
+                <button class="lb-tab" data-lb="friends">Prijatelji</button>
+            </div>
+
+            <!-- Leaderboard List -->
+            <div class="leaderboard-container">
+                <div id="leaderboardList" class="leaderboard-list">
+                    <!-- Will be populated by JS -->
+                </div>
+            </div>
+
+            <!-- Your Rank -->
+            <div class="your-rank-card">
+                <h3>Tvoja Pozicija</h3>
+                <div id="yourRank" class="rank-display">
+                    <span class="rank-number">#-</span>
+                    <span class="rank-points">0 XP</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Tab -->
+        <section id="achievements" class="tab-content">
+            <h2>🎖️ Achievements</h2>
+            <p class="section-description">Otključaj sve achievements i postani legenda! 🔥</p>
+
+            <div class="achievements-stats">
+                <div class="achievement-stat">
+                    <span class="stat-number" id="unlockedCount">0</span>
+                    <span class="stat-label">Otključano</span>
+                </div>
+                <div class="achievement-stat">
+                    <span class="stat-number" id="totalAchievementsCount">20</span>
+                    <span class="stat-label">Ukupno</span>
+                </div>
+                <div class="achievement-stat">
+                    <span class="stat-number" id="achievementProgress">0%</span>
+                    <span class="stat-label">Progres</span>
+                </div>
+            </div>
+
+            <div class="achievements-grid" id="achievementsGrid">
+                <!-- Will be populated by JS -->
+            </div>
+        </section>
+
+        <!-- Quests Tab -->
+        <section id="quests" class="tab-content">
+            <h2>🎯 Daily & Weekly Quests</h2>
+            <p class="section-description">Ispuni quest-ove i osvoji ekstra XP! 🎁</p>
+
+            <div class="quests-container">
+                <div class="quests-section">
+                    <h3>📅 Daily Quests (Resetuje se svakog dana)</h3>
+                    <div id="dailyQuests" class="quests-list">
+                        <!-- Will be populated by JS -->
+                    </div>
+                </div>
+
+                <div class="quests-section">
+                    <h3>📆 Weekly Quests (Resetuje se svake nedelje)</h3>
+                    <div id="weeklyQuests" class="quests-list">
+                        <!-- Will be populated by JS -->
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
+    <!-- XP Notification Toast -->
+    <div id="xpToast" class="xp-toast">
+        <span id="xpToastText">+50 XP</span>
+    </div>
+
+    <!-- Level Up Modal -->
+    <div id="levelUpModal" class="modal">
+        <div class="modal-content level-up">
+            <h2>🎉 LEVEL UP! 🎉</h2>
+            <div class="level-up-display">
+                <div class="level-number" id="newLevel">2</div>
+            </div>
+            <p>Čestitamo! Dostigao si novi level!</p>
+            <button class="btn btn-primary" onclick="app.closeLevelUpModal()">Nastavi</button>
+        </div>
+    </div>
+
     <footer class="footer">
-        <p>© 2024 FitTrack - Made with 💪 by You</p>
+        <p>© 2024 FitTrack PRO - Level Up Your Fitness 💪</p>
     </footer>
 
     <script src="app.js"></script>
