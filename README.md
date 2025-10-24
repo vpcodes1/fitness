@@ -1,6 +1,8 @@
-# 💪 FitTrack PRO - Level Up Your Fitness
+# 💪 FitTrack PRO V2.0 - Level Up Your Fitness
 
-Moderna web aplikacija za praćenje treninga sa **Gamification**, **Leaderboard**, **Achievements**, **Daily Quests**, **Quick Tracking**, i **Advanced Analytics**!
+🔥 **VERZIJA 2.0 RELEASED!** 🔥
+
+Moderna web aplikacija za praćenje treninga sa **Gamification**, **Leaderboard**, **50 Achievements**, **Daily Quests**, **Quick Tracking**, **Advanced Analytics**, **Nutrition Tracking**, **Workout Plans**, **Progress Photos**, **Boss Fights**, i **Data Export**!
 
 ## 🚀 Šta Je Novo? (PRO Features)
 
@@ -17,7 +19,7 @@ Moderna web aplikacija za praćenje treninga sa **Gamification**, **Leaderboard*
 - **Weekly Challenges** - Volume Challenge i drugi nedeljni izazovi
 - **Competitive Atmosphere** - Motivacija kroz takmičenje
 
-### 🎖️ 3. Achievements System (20 Achievements!)
+### 🎖️ 3. Achievements System (50 Achievements! ⬆️ V2.0)
 - Prvi Korak 🎯 - Završi prvu vežbu
 - Posvećenost 💪 - 10 vežbi
 - Veteran 🏆 - 50 vežbi
@@ -204,11 +206,13 @@ Za razliku od MyFitnessPal ili Strong App, **FitTrack PRO** ima:
 
 ---
 
-## 📈 Statistika Koda
+## 📈 Statistika Koda (V2.0!)
 
-- **~1100 linija JavaScript** - Kompletan gamification sistem
-- **~1330 linija CSS** - Dizajn za sve komponente
-- **~410 linija HTML** - 8 kompletnih tab-ova
+- **~1500 linija JavaScript** - Kompletan gamification + V2.0 features
+- **~1800 linija CSS** - Dizajn za SVE komponente
+- **~610 linija HTML** - 11 kompletnih tab-ova
+- **50 Achievements** - Duplo više!
+- **5 Boss Fights** - Epic challenges!
 - **0 dependencies** - Pure vanilla JS!
 
 ---
@@ -224,15 +228,51 @@ Za razliku od MyFitnessPal ili Strong App, **FitTrack PRO** ima:
 
 ---
 
-## 📝 Future Features (Roadmap)
+## ✅ VERZIJA 2.0 - RELEASED!
 
-### Verzija 2.0
-- [ ] Custom workout plans & templates
-- [ ] Nutrition tracking (kalorije, makronutrienti)
-- [ ] Progress photos (pre/posle)
-- [ ] Export data (PDF, CSV)
-- [ ] More achievements (target: 50+)
-- [ ] Boss fights (special challenge workouts)
+### ✨ V2.0 NEW FEATURES:
+- [x] **Custom workout plans** & templates ✅
+- [x] **Nutrition tracking** (kalorije, makronutrienti) ✅
+- [x] **Progress photos** (pre/posle) ✅
+- [x] **Export data** (PDF, CSV) ✅
+- [x] **50 Achievements** (bilo 20!) ✅
+- [x] **Boss Fights** (5 epic boss-ova) ✅
+
+### 🥗 Nutrition Tracking (NEW!)
+- Praćenje kalorija i 3 makronutrienta (protein, carbs, fats)
+- Dnevni ciljevi i progress bars
+- Dodavanje obroka sa detaljima
+- Prilagodljivi nutritivni ciljevi
+- Dashboard integracija
+
+### 📋 Workout Plans (NEW!)
+- Kreiranje custom workout planova
+- Template sistem
+- Praćenje treninga po planovima
+- Plan management (create, delete)
+
+### 📸 Progress Photos (NEW!)
+- Upload progress fotografija
+- Before/After tracking
+- Date stamps
+- Visual transformation tracking
+
+### 📥 Data Export (NEW!)
+- Export workouts u CSV format
+- PDF Analytics Report
+- Kompletna istorija podataka
+
+### ⚔️ Boss Fights (NEW!)
+5 Epic Boss-ova sa različitim težinama:
+1. **Iron Golem** (Easy) - 200 XP
+2. **Steel Titan** (Medium) - 500 XP
+3. **Thunder Beast** (Hard) - 1000 XP
+4. **Demon King** (Very Hard) - 2500 XP
+5. **Ultimate Dragon** (LEGENDARY) - 10000 XP
+
+Svaki boss ima specifične zahteve i nagrade!
+
+## 📝 Future Features (Roadmap)
 
 ### Verzija 3.0 (Backend)
 - [ ] Node.js + Express backend

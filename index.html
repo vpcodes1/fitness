@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FitTrack Pro - Level Up Your Fitness</title>
+    <title>FitTrack Pro V2.0 - Level Up Your Fitness</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <nav class="navbar">
         <div class="container">
-            <h1 class="logo">💪 FitTrack <span class="pro-badge">PRO</span></h1>
+            <h1 class="logo">💪 FitTrack <span class="pro-badge">V2.0</span></h1>
             <div class="user-level">
                 <span id="userLevelNav">Level 1</span>
                 <span class="xp-text" id="xpNav">0 XP</span>
@@ -21,8 +21,11 @@
                     <a href="#dashboard" class="nav-link active" data-tab="dashboard">🏠 Dashboard</a>
                     <a href="#quick" class="nav-link" data-tab="quick">⚡ Quick</a>
                     <a href="#workout" class="nav-link" data-tab="workout">➕ Nova Vežba</a>
+                    <a href="#plans" class="nav-link" data-tab="plans">📋 Plans</a>
+                    <a href="#nutrition" class="nav-link" data-tab="nutrition">🥗 Nutrition</a>
                     <a href="#history" class="nav-link" data-tab="history">📖 Istorija</a>
                     <a href="#analytics" class="nav-link" data-tab="analytics">📊 Napredak</a>
+                    <a href="#bossfights" class="nav-link" data-tab="bossfights">⚔️ Boss Fights</a>
                     <a href="#leaderboard" class="nav-link" data-tab="leaderboard">🏆 Leaderboard</a>
                     <a href="#achievements" class="nav-link" data-tab="achievements">🎖️ Achievements</a>
                     <a href="#quests" class="nav-link" data-tab="quests">🎯 Quests</a>
@@ -62,7 +65,7 @@
                     </div>
                     <div class="mini-stat">
                         <span class="mini-stat-label">Achievements</span>
-                        <span class="mini-stat-value" id="totalAchievements">0/20</span>
+                        <span class="mini-stat-value" id="totalAchievements">0/50</span>
                     </div>
                     <div class="mini-stat">
                         <span class="mini-stat-label">Rank</span>
@@ -94,10 +97,10 @@
                     </div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-icon">⚡</div>
+                    <div class="stat-icon">🍎</div>
                     <div class="stat-info">
-                        <h3 id="totalSets">0</h3>
-                        <p>Ukupno Setova</p>
+                        <h3 id="todayCalories">0</h3>
+                        <p>Kalorije Danas</p>
                     </div>
                 </div>
             </div>
@@ -222,6 +225,90 @@
             </div>
         </section>
 
+        <!-- Workout Plans Tab (NEW V2.0) -->
+        <section id="plans" class="tab-content">
+            <h2>📋 Workout Plans</h2>
+            <p class="section-description">Kreiraj custom workout planove ili izaberi gotove template-e!</p>
+
+            <div class="plans-actions">
+                <button class="btn btn-primary" onclick="app.showCreatePlanModal()">+ Kreiraj Novi Plan</button>
+            </div>
+
+            <div class="plans-grid" id="plansGrid">
+                <p class="empty-state">Nemaš workout planove. Kreiraj svoj prvi plan! 💪</p>
+            </div>
+        </section>
+
+        <!-- Nutrition Tab (NEW V2.0) -->
+        <section id="nutrition" class="tab-content">
+            <h2>🥗 Nutrition Tracking</h2>
+            <p class="section-description">Prati kalorije i makronutriente!</p>
+
+            <!-- Daily Summary -->
+            <div class="nutrition-summary">
+                <h3>Danas (<span id="nutritionDate"></span>)</h3>
+                <div class="macro-cards">
+                    <div class="macro-card calories">
+                        <div class="macro-icon">🔥</div>
+                        <div class="macro-info">
+                            <div class="macro-value"><span id="caloriesConsumed">0</span> / <span id="caloriesGoal">2000</span></div>
+                            <div class="macro-label">Kalorije</div>
+                        </div>
+                        <div class="macro-progress">
+                            <div class="macro-progress-fill" id="caloriesProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="macro-card protein">
+                        <div class="macro-icon">🍗</div>
+                        <div class="macro-info">
+                            <div class="macro-value"><span id="proteinConsumed">0</span>g / <span id="proteinGoal">150</span>g</div>
+                            <div class="macro-label">Proteini</div>
+                        </div>
+                        <div class="macro-progress">
+                            <div class="macro-progress-fill" id="proteinProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="macro-card carbs">
+                        <div class="macro-icon">🍞</div>
+                        <div class="macro-info">
+                            <div class="macro-value"><span id="carbsConsumed">0</span>g / <span id="carbsGoal">250</span>g</div>
+                            <div class="macro-label">Ugljeni Hidrati</div>
+                        </div>
+                        <div class="macro-progress">
+                            <div class="macro-progress-fill" id="carbsProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="macro-card fats">
+                        <div class="macro-icon">🥑</div>
+                        <div class="macro-info">
+                            <div class="macro-value"><span id="fatsConsumed">0</span>g / <span id="fatsGoal">70</span>g</div>
+                            <div class="macro-label">Masti</div>
+                        </div>
+                        <div class="macro-progress">
+                            <div class="macro-progress-fill" id="fatsProgress" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add Meal -->
+            <div class="add-meal-section">
+                <button class="btn btn-primary" onclick="app.showAddMealModal()">+ Dodaj Obrok</button>
+                <button class="btn btn-secondary" onclick="app.showSetGoalsModal()">⚙️ Podesi Ciljeve</button>
+            </div>
+
+            <!-- Meals Today -->
+            <div class="meals-section">
+                <h3>Obroci Danas</h3>
+                <div id="mealsList" class="meals-list">
+                    <p class="empty-state">Nema unetih obroka danas.</p>
+                </div>
+            </div>
+        </section>
+
         <!-- History Tab -->
         <section id="history" class="tab-content">
             <h2>Istorija Vežbi</h2>
@@ -235,6 +322,7 @@
                     <option value="ruke">Ruke</option>
                     <option value="trbuh">Trbuh</option>
                 </select>
+                <button class="btn btn-secondary" onclick="app.exportWorkoutsCSV()">📥 Export CSV</button>
             </div>
             <div id="historyList" class="history-list">
                 <p class="empty-state">Nema zapisanih vežbi.</p>
@@ -244,6 +332,22 @@
         <!-- Analytics Tab -->
         <section id="analytics" class="tab-content">
             <h2>Tvoj Napredak</h2>
+
+            <!-- Export Button -->
+            <div class="analytics-actions">
+                <button class="btn btn-secondary" onclick="app.exportAnalyticsPDF()">📄 Export PDF Report</button>
+            </div>
+
+            <!-- Progress Photos (NEW V2.0) -->
+            <div class="progress-photos-section">
+                <h3>📸 Progress Photos</h3>
+                <div class="photos-grid" id="progressPhotos">
+                    <div class="photo-upload-card" onclick="app.addProgressPhoto()">
+                        <div class="upload-icon">📷</div>
+                        <div>Dodaj Fotografiju</div>
+                    </div>
+                </div>
+            </div>
 
             <!-- Personal Records -->
             <div class="pr-section">
@@ -288,13 +392,22 @@
                     </div>
                 </div>
 
-                <!-- Volume per Muscle Group -->
                 <div class="chart-section">
                     <h3>Volumen Po Mišićnim Grupama (7 dana)</h3>
                     <div id="muscleVolumeChart" class="chart">
                         <p class="empty-state">Dodaj vežbe da vidiš volumen.</p>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Boss Fights Tab (NEW V2.0) -->
+        <section id="bossfights" class="tab-content">
+            <h2>⚔️ Boss Fights</h2>
+            <p class="section-description">Specijalni challenge workout-i! Pobedi Boss-ove za MASIVNE nagrade! 👑</p>
+
+            <div class="boss-fights-grid" id="bossFightsGrid">
+                <!-- Will be populated by JS -->
             </div>
         </section>
 
@@ -339,7 +452,7 @@
         <!-- Achievements Tab -->
         <section id="achievements" class="tab-content">
             <h2>🎖️ Achievements</h2>
-            <p class="section-description">Otključaj sve achievements i postani legenda! 🔥</p>
+            <p class="section-description">Otključaj sve achievements i postani legenda! 🔥 (50 Total!)</p>
 
             <div class="achievements-stats">
                 <div class="achievement-stat">
@@ -347,7 +460,7 @@
                     <span class="stat-label">Otključano</span>
                 </div>
                 <div class="achievement-stat">
-                    <span class="stat-number" id="totalAchievementsCount">20</span>
+                    <span class="stat-number" id="totalAchievementsCount">50</span>
                     <span class="stat-label">Ukupno</span>
                 </div>
                 <div class="achievement-stat">
@@ -384,6 +497,95 @@
         </section>
     </main>
 
+    <!-- Modals -->
+
+    <!-- Create Plan Modal -->
+    <div id="createPlanModal" class="modal">
+        <div class="modal-content">
+            <h2>Kreiraj Workout Plan</h2>
+            <form id="createPlanForm" class="workout-form">
+                <div class="form-group">
+                    <label for="planName">Naziv Plana</label>
+                    <input type="text" id="planName" placeholder="npr. PPL Split, Upper/Lower..." required>
+                </div>
+                <div class="form-group">
+                    <label for="planDescription">Opis</label>
+                    <textarea id="planDescription" rows="3" placeholder="Opis workout plana..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="planDays">Broj Dana</label>
+                    <input type="number" id="planDays" min="1" max="7" value="3" required>
+                </div>
+                <div class="modal-buttons">
+                    <button type="submit" class="btn btn-primary">Sačuvaj Plan</button>
+                    <button type="button" class="btn btn-secondary" onclick="app.closeCreatePlanModal()">Otkaži</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add Meal Modal -->
+    <div id="addMealModal" class="modal">
+        <div class="modal-content">
+            <h2>Dodaj Obrok</h2>
+            <form id="addMealForm" class="workout-form">
+                <div class="form-group">
+                    <label for="mealName">Naziv Obroka</label>
+                    <input type="text" id="mealName" placeholder="npr. Doručak, Ručak..." required>
+                </div>
+                <div class="form-group">
+                    <label for="mealCalories">Kalorije</label>
+                    <input type="number" id="mealCalories" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label for="mealProtein">Proteini (g)</label>
+                    <input type="number" id="mealProtein" min="0" step="0.1" required>
+                </div>
+                <div class="form-group">
+                    <label for="mealCarbs">Ugljeni Hidrati (g)</label>
+                    <input type="number" id="mealCarbs" min="0" step="0.1" required>
+                </div>
+                <div class="form-group">
+                    <label for="mealFats">Masti (g)</label>
+                    <input type="number" id="mealFats" min="0" step="0.1" required>
+                </div>
+                <div class="modal-buttons">
+                    <button type="submit" class="btn btn-primary">Dodaj Obrok</button>
+                    <button type="button" class="btn btn-secondary" onclick="app.closeAddMealModal()">Otkaži</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Set Goals Modal -->
+    <div id="setGoalsModal" class="modal">
+        <div class="modal-content">
+            <h2>Podesi Nutritivne Ciljeve</h2>
+            <form id="setGoalsForm" class="workout-form">
+                <div class="form-group">
+                    <label for="goalCalories">Dnevni Cilj - Kalorije</label>
+                    <input type="number" id="goalCalories" min="0" value="2000" required>
+                </div>
+                <div class="form-group">
+                    <label for="goalProtein">Proteini (g)</label>
+                    <input type="number" id="goalProtein" min="0" value="150" required>
+                </div>
+                <div class="form-group">
+                    <label for="goalCarbs">Ugljeni Hidrati (g)</label>
+                    <input type="number" id="goalCarbs" min="0" value="250" required>
+                </div>
+                <div class="form-group">
+                    <label for="goalFats">Masti (g)</label>
+                    <input type="number" id="goalFats" min="0" value="70" required>
+                </div>
+                <div class="modal-buttons">
+                    <button type="submit" class="btn btn-primary">Sačuvaj Ciljeve</button>
+                    <button type="button" class="btn btn-secondary" onclick="app.closeSetGoalsModal()">Otkaži</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
     <!-- XP Notification Toast -->
     <div id="xpToast" class="xp-toast">
         <span id="xpToastText">+50 XP</span>
@@ -402,9 +604,10 @@
     </div>
 
     <footer class="footer">
-        <p>© 2024 FitTrack PRO - Level Up Your Fitness 💪</p>
+        <p>© 2024 FitTrack PRO V2.0 - Level Up Your Fitness 💪</p>
     </footer>
 
     <script src="app.js"></script>
+    <script src="app-v2.js"></script>
 </body>
 </html>
